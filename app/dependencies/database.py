@@ -1,0 +1,7 @@
+from fastapi import Depends
+
+from app.core.database import get_db
+
+
+def get_db_dependency():
+    return Depends(get_db)
